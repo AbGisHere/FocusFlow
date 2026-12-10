@@ -7,6 +7,7 @@ import { ThemeToggle } from "@/components/theme-toggle"
 import { FrostedHeader } from "@/components/frosted-header"
 import { useEffect, useState } from "react"
 import { version } from "@/lib/version"
+import { Credit } from "@/components/credit"
 
 export function HomePage() {
   const [session, setSession] = useState<any>(null)
@@ -127,9 +128,10 @@ export function HomePage() {
             </div>
           </div>
 
-          <div className="text-center text-sm text-muted-foreground">
+          <footer className="text-center text-sm text-muted-foreground">
             <p>Version {version} • Built with Next.js 15, TypeScript, and Tailwind CSS</p>
-          </div>
+            <Credit className="mt-2" />
+          </footer>
         </div>
       </main>
     </div>

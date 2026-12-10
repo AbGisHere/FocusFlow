@@ -9,6 +9,7 @@ import { ProfileDropdown } from "@/components/profile-dropdown"
 import { FrostedHeader } from "@/components/frosted-header"
 import { AuthenticatedBackgroundMusic } from "@/components/authenticated-background-music"
 import { useEffect, useState } from "react"
+import { Credit } from "@/components/credit"
 
 export function DashboardShell({
   children,
@@ -119,6 +120,10 @@ export function DashboardShell({
       <main className="w-full px-4 sm:px-6 lg:px-8 pt-24 pb-8 overflow-visible">
         {children}
       </main>
+
+      <footer className="px-4 pb-6 text-center">
+        <Credit />
+      </footer>
     </div>
   )
 }

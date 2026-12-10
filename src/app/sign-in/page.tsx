@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation"
 import { authClient } from "@/lib/auth-client"
 import { Github, Chrome } from "lucide-react"
 import { version } from "@/lib/version"
+import { Credit } from "@/components/credit"
 
 export default function SignInPage() {
   const router = useRouter()
@@ -87,6 +88,7 @@ export default function SignInPage() {
               <span>•</span>
               <span>v{version}</span>
             </div>
+            <Credit className="mt-3 text-center" />
           </div>
         </div>
       </div>

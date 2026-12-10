@@ -19,6 +19,11 @@ Search and sharing, and the build fixed.
   for the browser.
 - **Fixed** the version on the landing and sign-in pages, which still read
   0.11.1.
+- **Added** a small "by Abhinav Gupta" credit, linking to
+  [abgupta.me](https://abgupta.me), under the landing page, the sign-in card
+  and the dashboard.
+- **Security:** Next.js 15.5.9 to 15.5.29, the first 15.x release clear of
+  the framework's advisories (`npm audit`).
 - Moved to [focusflow.abgupta.me](https://focusflow.abgupta.me); the old
   `focusflow-abg.vercel.app` address redirects there.
 - Rewrote the README and moved the release notes here.
