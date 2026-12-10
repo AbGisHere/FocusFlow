@@ -7,6 +7,8 @@ Every release of FocusFlow, newest first. Each version is a git tag.
 - Moved to [focusflow.abgupta.me](https://focusflow.abgupta.me); the old
   `focusflow-abg.vercel.app` address redirects there.
 - Rewrote the README and moved the release notes here.
+- Added an app icon (a stopwatch ring around a check) in place of the
+  browser's default.
 
 ## 1.0.0 (2026-01-09)
 
