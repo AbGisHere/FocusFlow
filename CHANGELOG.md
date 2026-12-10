@@ -24,6 +24,19 @@ Search and sharing, and the build fixed.
   and the dashboard.
 - **Security:** Next.js 15.5.9 to 15.5.29, the first 15.x release clear of
   the framework's advisories (`npm audit`).
+- **Security:** Better Auth 1.4.10 to 1.7.7, the first release clear of its
+  two critical advisories (OAuth state usable as a magic link; OAuth
+  refresh-token replay), and jsPDF 4.0.0 to 4.2.1 (HTML injection in its
+  new-window output), plus `npm audit fix` for the rest of the dependency
+  tree. `npm audit` is down from 17 findings to 4: next's bundled PostCSS
+  (fixed only in Next 16) and `@tailwindcss/typography`'s PostCSS selector
+  parser (fixed only in a major bump).
+- **Database:** Better Auth 1.7 checks the schema at start-up and refuses
+  every auth request on a mismatch, and expects an `accounts.password`
+  column even with email sign-in off. The column is added to
+  `prisma/schema.prisma` (nullable, never written for Google accounts);
+  run `npm run db:push` against the production database before this
+  release deploys.
 - Moved to [focusflow.abgupta.me](https://focusflow.abgupta.me); the old
   `focusflow-abg.vercel.app` address redirects there.
 - Rewrote the README and moved the release notes here.

@@ -38,6 +38,10 @@ model Account {
   scope                 String?
   idToken               String?
   sessionState          String?
+  // Better Auth 1.7 validates the schema at start-up and refuses every auth
+  // request on a mismatch; it expects this column even with email and
+  // password sign-in off. Nullable, never written for Google accounts.
+  password              String?
   createdAt             DateTime  @default(now())
   updatedAt             DateTime  @updatedAt
   user                  User      @relation(fields: [userId], references: [id], onDelete: Cascade)
