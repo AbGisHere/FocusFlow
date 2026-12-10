@@ -5,7 +5,7 @@
 
 > A modern productivity dashboard to manage tasks and calendar events in one place.
 
-🔗 **Live Demo:** [https://FocusFlow-AbG.vercel.app](https://FocusFlow-AbG.vercel.app)
+🔗 **Live Demo:** [https://focusflow.abgupta.me](https://focusflow.abgupta.me)
 
 ---
 
