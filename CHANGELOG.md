@@ -2,8 +2,23 @@
 
 Every release of FocusFlow, newest first. Each version is a git tag.
 
-## Unreleased
+## 1.0.1 (2026-12-10)
 
+Search and sharing, and the build fixed.
+
+- **Fixed** the build: an unused SVG loader rule in `next.config.js` asked
+  for `@svgr/webpack`, which isn't installed, so the app icon broke every
+  build since it was added. The rule is gone and the icon is linked.
+- **Added** search and share metadata: a canonical URL per public page, Open
+  Graph and Twitter cards with a 1200x630 share image drawn from the app
+  icon, `WebApplication` JSON-LD, `robots.txt` and `sitemap.xml`.
+- **Changed** the signed-in pages (dashboard, study session, timer) to
+  `noindex`; `robots.txt` keeps crawlers out of them and the API.
+- **Changed** the landing page to render on the server, so its heading and
+  copy are in the HTML; only the theme toggle and the sign-in button wait
+  for the browser.
+- **Fixed** the version on the landing and sign-in pages, which still read
+  0.11.1.
 - Moved to [focusflow.abgupta.me](https://focusflow.abgupta.me); the old
   `focusflow-abg.vercel.app` address redirects there.
 - Rewrote the README and moved the release notes here.

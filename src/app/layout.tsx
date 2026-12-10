@@ -6,13 +6,29 @@ import { SettingsProvider } from "@/contexts/settings-context"
 import { MusicProvider } from "@/contexts/music-context"
 import { MinimizedTimer } from "@/components/minimized-timer"
 import { AuthenticatedBackgroundMusic } from "@/components/authenticated-background-music"
+import { openGraphBase, site } from "@/lib/site"
 import "./globals.css"
 
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "FocusFlow - Productivity Dashboard",
-  description: "A modern productivity dashboard for managing tasks and events",
+  metadataBase: new URL(site.url),
+  title: { default: site.title, template: `%s | ${site.name}` },
+  description: site.description,
+  applicationName: site.name,
+  authors: [{ name: site.author.name, url: site.author.url }],
+  creator: site.author.name,
+  openGraph: {
+    ...openGraphBase,
+    title: site.title,
+    description: site.description,
+    url: "/",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: site.title,
+    description: site.description,
+  },
 }
 
 export default function RootLayout({

@@ -1,6 +1,6 @@
 # FocusFlow
 
-![Version](https://img.shields.io/badge/version-1.0.0-green.svg)
+![Version](https://img.shields.io/badge/version-1.0.1-green.svg)
 ![Status](https://img.shields.io/badge/status-live-success.svg)
 
 > A productivity dashboard for students: tasks, subjects, a calendar and a study timer in one place.
@@ -133,10 +133,12 @@ src/
 │   ├── timer/[id]/     # the full-screen timer
 │   ├── study-session/[id]/
 │   ├── sign-in/
-│   └── page.tsx        # landing page
-├── components/         # header, profile menu, theme toggle, minimised timer, music player
+│   ├── page.tsx        # landing page (metadata and JSON-LD; the page itself is in components/)
+│   └── robots.ts, sitemap.ts, opengraph-image.tsx, icon.svg
+├── components/         # landing page, dashboard shell, header, profile menu, theme toggle,
+│                       # minimised timer, music player
 ├── contexts/           # theme and timer state
-└── lib/                # Better Auth (server and client), Prisma client, version
+└── lib/                # Better Auth (server and client), Prisma client, version, site facts
 prisma/schema.prisma    # users and auth, tasks, subjects, events, study sessions
 middleware.ts           # route protection (a lightweight cookie check, edge-safe)
 ```
